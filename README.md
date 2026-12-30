@@ -6,16 +6,18 @@
 
 Open to remote full-stack and AI roles.
 
+### Experience
+
+- **Lucy AI**, Full-Stack Developer (Mar–Dec 2026): frontend and backend features for a multilingual voice-agent and chatbot platform.
+- **A2SV**, Software Engineering Trainee (2025–2026): 500+ algorithm problems, data structures and system design.
+- **10 Academy**, AI & Data Engineering fellowship (2025–2026).
+
 ### Selected work
 
-- **[Tibeb AI](https://tibeb-ai-hadiyyisa.vercel.app/)**: speech recognition and an AI voice for Hadiyyisa. 64% fewer word errors than the closest existing model on 80 unseen recordings. *Python, FastAPI, Next.js*
-- **[GebetaLink](https://www.eyubirhanu.site/work/gebetalink)** (2025–2026): restaurant POS that served 5 restaurants and 1,000+ orders a day at its peak. *Next.js, Node.js, MongoDB, Socket.IO*
 - **[Zemeromo](https://www.eyubirhanu.site/work/zemeromo)**: gospel music platform with private streaming, offline downloads and artist payouts. *Pre-launch. Flutter, Node.js, MongoDB*
-- **[Selayu](https://github.com/eyuBirhanu/selayu)**: an offline Amharic party game. *Flutter*
+- **[Selayu](https://github.com/eyuBirhanu/selayu)**: an offline Amharic party game for 3–24 friends. *Flutter*
+- **[GebetaLink](https://www.eyubirhanu.site/work/gebetalink)** (2025–2026): restaurant POS that served 5 restaurants and 1,000+ orders a day at its peak. *Next.js, Node.js, MongoDB, Socket.IO*
 
 Most product code is private. The case studies explain the architecture and trade-offs.
 
-### Before this
-
-Full-Stack Developer at Lucy AI (Mar–Dec 2026) · A2SV, 500+ algorithm problems · 10 Academy AI & Data Engineering fellowship · B.Sc. Computer Science, expected 2027
-
+B.Sc. Computer Science, expected 2027
