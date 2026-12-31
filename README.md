@@ -14,7 +14,7 @@ Open to remote full-stack and AI roles.
 
 ### Selected work
 
-- **[Zemeromo](https://www.eyubirhanu.site/work/zemeromo)**: gospel music platform with private streaming, offline downloads and artist payouts. *Pre-launch. Flutter, Node.js, MongoDB*
+- **[Zemeromo](https://www.eyubirhanu.site/work/zemeromo)**: gospel music platform with private streaming, offline downloads and artist payouts. Available on Android. *Flutter, Node.js, MongoDB*
 - **[Selayu](https://github.com/eyuBirhanu/selayu)**: an offline Amharic party game for 3–24 friends. *Flutter*
 - **[GebetaLink](https://www.eyubirhanu.site/work/gebetalink)** (2025–2026): restaurant POS that served 5 restaurants and 1,000+ orders a day at its peak. *Next.js, Node.js, MongoDB, Socket.IO*
 
